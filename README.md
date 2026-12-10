@@ -1,8 +1,8 @@
 # The Funniest 'Did You Run the Tests?' Excuse
 
-![badge](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba.svg)
-![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Kikuk00/makefun-u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/rank.svg)
-![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Kikuk00/makefun-u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/reward.svg)
+[![make.fun · u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Kikuk00/makefun-u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/Kikuk00/makefun-u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 
 A make.fun entry: the funniest one-line reply an AI agent can give when a
 developer asks whether it ran the tests — and it knows full well it did not.
